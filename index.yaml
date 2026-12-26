@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  mavenwebappchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-26T11:54:25.311056451+05:30"
+    description: A Helm chart for Kubernetes
+    digest: a783411ee61d6612f2ddc208f1fae112479d7bee461cec425bef5b2e720f35b4
+    name: mavenwebappchart
+    type: application
+    urls:
+    - https://hariiikrishn.github.io/helm2/mavenwebappchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-26T11:54:25.309015129+05:30"
